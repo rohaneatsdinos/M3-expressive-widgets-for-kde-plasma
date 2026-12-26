@@ -6,13 +6,14 @@
     "Name": "M3 Expressive Clock",
     "Icon": "preferences-system-time",
     "Category": "Date and Time",
-    "License": "BSD-2-Clause",
+    "License": "MIT",
     "Version": "4.16",
-    "Description": "An analog clock with timer, stopwatch and alarms, inspired by Material 3 Expressive.",
+    "Description": "A material 3 expressive inspired analog clock widget for kde plasma.",
     "Authors": [
       {
         "Name": "rohaneatsdinos"
       }
-    ]
+    ],
+    "Website": "https://github.com/rohaneatsdinos/M3-expressive-widgets-for-kde-plasma",
   }
 }
