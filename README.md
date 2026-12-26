@@ -1,6 +1,7 @@
 # M3 Expressive Widgets for KDE Plasma 6
 
 A collection of Material 3 Expressive-inspired plasmoids built for KDE Plasma 6.
+
 I do design , AI do code yay
 
 ## Included Widgets (new widgets coming !)
