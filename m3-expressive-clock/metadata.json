@@ -1,0 +1,20 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "X-Plasma-API-Minimum-Version": "6.0",
+  "KPlugin": {
+    "Id": "io.github.rohaneatsdinos.m3clock",
+    "Name": "M3 Expressive Clock",
+    "Icon": "preferences-system-time",
+    "Category": "Date and Time",
+    "License": "MIT",
+    "Version": "4.16",
+    "Description": "An analog clock with timer, stopwatch and alarms, inspired by Material 3 Expressive.",
+    "Authors": [
+      {
+        "Name": "rohaneatsdinos"
+      }
+    ],
+    "Website": "https://github.com/rohaneatsdinos/M3-expressive-widgets-for-kde-plasma",
+    "BugReportUrl": "https://github.com/rohaneatsdinos/M3-expressive-widgets-for-kde-plasma/issues"
+  }
+}
