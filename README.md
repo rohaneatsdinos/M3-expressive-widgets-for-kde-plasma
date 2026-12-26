@@ -1,0 +1,36 @@
+# M3 Expressive Widgets for KDE Plasma 6
+
+A collection of Material 3 Expressive-inspired plasmoids built for KDE Plasma 6.
+I do design , AI do code yay
+
+## Included Widgets (new widgets coming !)
+- M3 Expressive Clock (`m3-expressive-clock`)**: A Material 3 Expressive clock widget for the Plasma desktop.
+
+## Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com
+   cd M3-expressive-widgets-for-kde-plasma
+   ```
+
+2. Install the clock widget using `kpackagetool6`:
+   ```bash
+   kpackagetool6 -t Plasma/Applet -i ./m3-expressive-clock
+   ```
+
+3. Right-click your desktop or panel → **Add Widgets...** → search for **M3 Expressive Clock** and add it.
+
+## Screenshots
+ <img width="752" height="592" alt="m3-clock-4" src="https://github.com/user-attachments/assets/e80bb0d7-bc30-4864-9420-4a612e75a47b" />
+ <img width="752" height="592" alt="m3-clock-4" src="https://github.com/user-attachments/assets/31647750-ee5d-4772-aabe-63ae2b4d16fa" />
+
+under construction 
+<img width="688" height="709" alt="Screenshot_20261226_211652" src="https://github.com/user-attachments/assets/ef1ea008-6923-4a66-9af7-ef1d5e0ff474" />
+
+
+
+
+
+## License
+This project is licensed under the [MIT License](LICENSE).
