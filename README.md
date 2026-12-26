@@ -23,10 +23,11 @@ I do design , AI do code yay
 
 ## Screenshots
  <img width="752" height="592" alt="m3-clock-4" src="https://github.com/user-attachments/assets/e80bb0d7-bc30-4864-9420-4a612e75a47b" />
- <img width="752" height="592" alt="m3-clock-4" src="https://github.com/user-attachments/assets/31647750-ee5d-4772-aabe-63ae2b4d16fa" />
+ <img width="678" height="486" alt="m3-clock-2" src="https://github.com/user-attachments/assets/e277e504-98b0-4b62-b5fd-53c1c071798b" />
+
 
 under construction 
-<img width="688" height="709" alt="Screenshot_20261226_211652" src="https://github.com/user-attachments/assets/ef1ea008-6923-4a66-9af7-ef1d5e0ff474" />
+   <img width="688" height="709" alt="Screenshot_20261226_211652" src="https://github.com/user-attachments/assets/ef1ea008-6923-4a66-9af7-ef1d5e0ff474" />
 
 
 
