@@ -1,0 +1,3 @@
+These fonts are licensed under the SIL Open Font License 1.1 (https://openfontlicense.org), not the widget's licence.
+Google Sans Flex: Copyright 2015 Google LLC. All Rights Reserved.
+GoogleSans_17pt-SemiBold.ttf: Google Sans, Copyright 2025 The Google Sans Project Authors, SIL OFL 1.1 (openfontlicense.org)
