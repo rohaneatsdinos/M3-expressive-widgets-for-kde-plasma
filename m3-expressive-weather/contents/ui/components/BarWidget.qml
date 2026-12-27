@@ -25,6 +25,8 @@ Item {
     readonly property real grow: Math.max(0.01, sizeShape.value) / s
     readonly property real iconLead: sizeIcon.value / Math.max(0.01, sizeShape.value)
     readonly property real textFollow: sizeText.value / Math.max(0.01, sizeShape.value)
+    // 0 = icon on the left, 1 = icon on the right. The bounce is capped to keep things inside the capsule.
+    M3Spring { id: side; target: root.flip ? 1 : 0; immediate: !root.live; damping: Math.max(0.75, M3Motion.spatialDamping(0.8)) }
 
     component Line: Item {
         id: line
@@ -41,7 +43,7 @@ Item {
 
         // live horizontal/box bounds so text never lags or glides outside the bar;
         // mid/size still spring gently inside the capsule when toggling settings
-        x: (root.flip ? root.w - px - span : px) * root.s
+        x: (px + (root.w - 2 * px - span) * side.value) * root.s
         y: (midS.value - sizeS.value * 0.65) * root.s
         width: Math.max(0, span * root.s)
         height: Math.max(0, sizeS.value * 1.3 * root.s)
@@ -55,14 +57,16 @@ Item {
         M3Spring { id: sf; token: "defaultEffects"; target: line.show ? 1 : 0; immediate: !line.live;}
         Text {
             id: label
-            anchors.fill: parent
+            width: parent.width; height: parent.height
+            // slide across the box during a flip, so the alignment never jumps
+            x: Math.max(0, width - contentWidth) * (line.alignRight ? 1 - side.value : side.value)
             font.family: line.family
             font.weight: Font.Bold
             font.pixelSize: Math.max(1, line.height / 1.3)
             fontSizeMode: Text.HorizontalFit
             minimumPixelSize: Math.max(1, Math.round(line.height / 2))
             elide: Text.ElideRight
-            horizontalAlignment: line.alignRight !== root.flip ? Text.AlignRight : Text.AlignLeft
+            horizontalAlignment: Text.AlignLeft
             verticalAlignment: Text.AlignVCenter
             textFormat: Text.PlainText
             color: line.color
@@ -82,7 +86,7 @@ Item {
         Item {
             anchors.fill: parent
             Canvas {
-                x: root.flip ? stage.width - 90 * root.s : 10 * root.s; y: 10 * root.s
+                x: 10 * root.s + (stage.width - 100 * root.s) * side.value; y: 10 * root.s
                 // click: the badge presses in and turns a quarter; the icon stays upright
                 rotation: spin.value
                 scale: squash.value * root.iconLead
@@ -107,7 +111,7 @@ Item {
             }
             WeatherIcon {
                 z: 100
-                x: root.flip ? stage.width - 76 * root.s : 24 * root.s; y: 24 * root.s
+                x: 24 * root.s + (stage.width - 100 * root.s) * side.value; y: 24 * root.s
                 width: 52 * root.s; height: width
                 scale: root.iconLead
                 sample: root.data_?.now ?? null
