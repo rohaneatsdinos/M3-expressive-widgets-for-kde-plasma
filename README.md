@@ -16,11 +16,20 @@ I do design , AI do code yay
    ```
 
 2. Install the clock widget using `kpackagetool6`:
+
+   clock widget
+
    ```bash
    kpackagetool6 -t Plasma/Applet -i ./m3-expressive-clock
    ```
 
-3. Right-click your desktop or panel → **Edit Mode** → **Add Widgets...** → search for **M3 Expressive Clock** and add it.
+   weather widget:
+
+   ```bash
+   kpackagetool6 -t Plasma/Applet -i ./m3-expressive-weather
+   ```
+
+4. Right-click your desktop or panel → **Edit Mode** → **Add Widgets...** → search for **M3 Expressive Clock** and add it.
 
 ## Screenshots
  <img width="376" height="296" alt="m3-clock-4" src="https://github.com/user-attachments/assets/e80bb0d7-bc30-4864-9420-4a612e75a47b" />
