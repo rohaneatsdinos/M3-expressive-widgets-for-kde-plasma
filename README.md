@@ -6,6 +6,7 @@ I do design , AI do code yay
 
 ## Included Widgets (new widgets coming !)
 - M3 Expressive Clock (`m3-expressive-clock`)**: A Material 3 Expressive clock widget for the Plasma desktop.
+- M3 Expressive Weather (`m3-expressive-weather`)**: A Material 3 Expressive inspired weather widget.
 
 ## Installation
 
