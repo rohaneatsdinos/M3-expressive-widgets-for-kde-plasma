@@ -42,8 +42,9 @@ I do design , AI do code yay
 
 ## Screenshots
  <img width="376" height="296" alt="m3-clock-4" src="https://github.com/user-attachments/assets/e80bb0d7-bc30-4864-9420-4a612e75a47b" />
- <img width="339" height="243" alt="m3-clock-2" src="https://github.com/user-attachments/assets/e277e504-98b0-4b62-b5fd-53c1c071798b" />
- <img width="508" height="349" alt="watehrrr" src="https://github.com/user-attachments/assets/536ce583-c214-4554-b93e-2b79662771cc" 
+
+ <img width="508" height="349" alt="watehrrr" src="https://github.com/user-attachments/assets/536ce583-c214-4554-b93e-2b79662771cc" />
+ 
 <img width="490" height="241" alt="plaeyeree" src="https://github.com/user-attachments/assets/4a878ced-bd66-4e4a-90f7-f3bb5ba39c37" />
 
 
