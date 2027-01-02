@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"><kcfgfile name=""/><group name="General">
+<entry name="enableLyrics" type="Bool"><default>false</default></entry>
+<entry name="lyricsOn" type="Bool"><default>false</default></entry>
+<entry name="showPrev" type="Bool"><default>true</default></entry>
+<entry name="showPlay" type="Bool"><default>true</default></entry>
+<entry name="showNext" type="Bool"><default>true</default></entry>
+<entry name="reverseSkip" type="Bool"><default>false</default></entry>
+<entry name="showProgress" type="Bool"><default>true</default></entry>
+<entry name="progressStyle" type="Int"><default>-1</default></entry>
+<entry name="handleShape" type="String"><default>bar</default></entry>
+<entry name="showSource" type="Bool"><default>true</default></entry>
+<entry name="showText" type="Bool"><default>true</default></entry>
+<entry name="spin" type="Bool"><default>true</default></entry>
+<entry name="artShape" type="String"><default>cookie-7-sided</default></entry>
+<entry name="playShape" type="String"><default>cookie-12-sided</default></entry>
+<entry name="customBg" type="Color"><default>#202124</default></entry>
+<entry name="customAccent" type="Color"><default>#c4c7c5</default></entry>
+<entry name="playImage" type="String"><default></default></entry>
+<entry name="handleImage" type="String"><default></default></entry>
+<entry name="handleAngle" type="Int"><default>0</default></entry>
+<entry name="showCover" type="Bool"><default>true</default></entry>
+<entry name="roundedFont" type="Bool"><default>false</default></entry>
+<entry name="fontFamily" type="String"><default></default></entry>
+<entry name="style" type="Int"><default>0</default></entry>
+<entry name="bgOpacity" type="Int"><default>100</default></entry>
+<entry name="lyricsOffset" type="Int"><default>0</default></entry>
+<entry name="bounciness" type="Int"><default>50</default></entry>
+<entry name="colorSource" type="Int"><default>1</default></entry>
+<entry name="boxCorner" type="Int"><default>100</default></entry>
+<entry name="lastPlayer" type="String"><default></default></entry>
+</group></kcfg>
