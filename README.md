@@ -13,7 +13,7 @@ I do design , AI do code yay
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://[github.com](https://github.com/rohaneatsdinos/M3-expressive-widgets-for-kde-plasma.git)
    cd M3-expressive-widgets-for-kde-plasma
    ```
 
